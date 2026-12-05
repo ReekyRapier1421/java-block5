@@ -1,13 +1,26 @@
 package block5.pract23.task3;
 
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-        if (args.length!=1) {
-            System.out.println("передайте целое значение x в аргументах программы");
+        if (args.length>1) {
+            System.out.println("напишите целый x ");
             return;
         }
+        String input;
+        if (args.length==0) {
+            System.out.println("введите целое значение x");
+            Scanner scanner=new Scanner(System.in);
+            if (!scanner.hasNextLine()) {
+                return;
+            }
+            input=scanner.nextLine().strip();
+        } else {
+            input=args[0];
+        }
         try {
-            int x=Integer.parseInt(args[0]);
+            int x=Integer.parseInt(input);
             Variable variable=new Variable("x");
             Add expression=new Add(new Subtract(new Multiply(variable, variable),
                     new Multiply(new Const(2), variable)), new Const(1));
