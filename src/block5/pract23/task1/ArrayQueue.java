@@ -2,8 +2,6 @@ package block5.pract23.task1;
 
 import block5.pract23.task2.AbstractQueue;
 
-// Инвариант: 0<=size()<=data.length. Элемент i расположен в (head+i) % data.length.
-// Контракты всех публичных операций приведены в интерфейсе Queue.
 public class ArrayQueue<E> extends AbstractQueue<E> {
     private Object[] data=new Object[4];
     private int head;
