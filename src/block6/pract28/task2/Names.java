@@ -6,13 +6,13 @@ import java.util.Map;
 public class Names {
     public static HashMap<String, String> createMap() {
         HashMap<String, String> people=new HashMap<>();
-        people.put("первый", "Да");
+        people.put("первый", "леонид");
         people.put("второй", "диниска");
-        people.put("третий", "эдмон");
-        people.put("четвертый", "Эдмонд");
+        people.put("четвертый", "эдмон");
+        people.put("четвертый", "эдмон");
         people.put("пятый", "федя");
         people.put("Соколов", "леня");
-        people.put("шестой", "леонид");
+        people.put("четвертый", "леонид");
         people.put("седьмой", "макс");
         people.put("восьмой", "Денис");
         people.put("девятый", "максимка");
